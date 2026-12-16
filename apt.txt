@@ -1,4 +1,4 @@
-xfce4
-xfce4-terminal
-firefox
 dbus-x11
+xfwm4
+xfce4-panel
+xfce4-terminal
