@@ -5,6 +5,7 @@ dependencies:
   - python=3.10
   - jupyter-remote-desktop-proxy
   - websockify
+  - firefox
   - ffmpeg
   - pip
   - pip:
