@@ -1,11 +1,11 @@
-name: ytdlp-env
+name: binder-desktop
 channels:
   - conda-forge
-  - defaults
 dependencies:
-  - python=3.11
+  - python=3.10
+  - jupyter-remote-desktop-proxy
+  - websockify
   - ffmpeg
-  - deno
   - pip
   - pip:
-    - yt-dlp[default]
+    - yt-dlp
